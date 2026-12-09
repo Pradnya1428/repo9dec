@@ -1,320 +1,234 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mini Finance - Banking Dashboard</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+    <title>Mini Finance - Overview</title>
 
-body {
-    background: #f4f6fb;
-    color: #263247;
-}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-.sidebar {
-    position: fixed;
-    width: 240px;
-    height: 100vh;
-    background: #172b4d;
-    color: white;
-    padding: 30px 20px;
-}
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;700&display=swap" rel="stylesheet">
 
-.sidebar h2 {
-    color: #43d9a3;
-    margin-bottom: 35px;
-}
-
-.sidebar a {
-    display: block;
-    padding: 15px;
-    color: white;
-    text-decoration: none;
-    border-radius: 8px;
-    margin-bottom: 8px;
-}
-
-.sidebar a:hover,
-.sidebar a.active {
-    background: #28466e;
-}
-
-.main {
-    margin-left: 240px;
-    padding: 30px;
-}
-
-.header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 30px;
-}
-
-.header h1 {
-    font-size: 27px;
-}
-
-.profile {
-    background: white;
-    padding: 12px 20px;
-    border-radius: 10px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-bottom: 30px;
-}
-
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 14px;
-    box-shadow: 0 3px 12px #00000008;
-}
-
-.card h3 {
-    color: #788398;
-    font-size: 15px;
-    margin-bottom: 15px;
-}
-
-.card h2 {
-    font-size: 27px;
-}
-
-.green {
-    color: #12a878;
-}
-
-.blue {
-    color: #3578e5;
-}
-
-.orange {
-    color: #ed9a36;
-}
-
-.content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
-}
-
-.section {
-    background: white;
-    padding: 25px;
-    border-radius: 14px;
-}
-
-.section h2 {
-    margin-bottom: 20px;
-}
-
-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-th, td {
-    padding: 15px 8px;
-    text-align: left;
-    border-bottom: 1px solid #eee;
-}
-
-th {
-    color: #8290a5;
-    font-size: 13px;
-}
-
-.status {
-    color: #12a878;
-    background: #e5f8f0;
-    padding: 6px 12px;
-    border-radius: 15px;
-}
-
-.quick-action {
-    background: #eef5ff;
-    padding: 15px;
-    border-radius: 10px;
-    margin-bottom: 12px;
-    color: #285caa;
-    cursor: pointer;
-}
-
-button {
-    background: #1677ed;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-@media(max-width: 900px) {
-    .sidebar {
-        width: 180px;
-    }
-    .main {
-        margin-left: 180px;
-    }
-    .cards {
-        grid-template-columns: 1fr;
-    }
-    .content {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media(max-width: 600px) {
-    .sidebar {
-        position: relative;
-        width: 100%;
-        height: auto;
-    }
-    .main {
-        margin-left: 0;
-        padding: 15px;
-    }
-    .header {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-    .section {
-        overflow-x: auto;
-    }
-}
-</style>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/tooplate-mini-finance.css" rel="stylesheet">
 </head>
 
 <body>
 
-<div class="sidebar">
-    <h2>Mini Finance</h2>
-    <a href="#" class="active">Dashboard</a>
-    <a href="#transactions">Transactions</a>
-    <a href="#accounts">My Accounts</a>
-    <a href="#payments">Payments</a>
-    <a href="#settings">Settings</a>
-    <a href="#help">Help Center</a>
-</div>
+<header class="navbar sticky-top flex-md-nowrap">
+    <div class="container px-5">
+        <a class="navbar-brand" href="index.html">
+            <span>Mini Finance</span>
+        </a>
+        <a href="#" class="bi-bell fs-4"></a>
+    </div>
+</header>
 
-<div class="main">
+<main class="container-fluid">
+<div class="row">
 
-    <div class="header">
-        <h1>Dashboard Overview</h1>
-        <div class="profile">Welcome, Admin 👤</div>
+<nav class="col-md-3 col-lg-2 d-md-block sidebar collapse px-4">
+    <div class="position-sticky pt-4">
+        <div class="text-center mb-4">
+            <img src="images/medium-shot-happy-man-smiling.jpg"
+                 class="profile-image img-fluid rounded-circle"
+                 alt="Thomas">
+            <h6 class="mt-3">Thomas</h6>
+        </div>
+
+        <ul class="nav flex-column">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">
+                    <i class="bi-house"></i> Overview
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="wallet.html">
+                    <i class="bi-wallet"></i> My Wallet
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="profile.html">
+                    <i class="bi-person"></i> Profile
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="setting.html">
+                    <i class="bi-gear"></i> Settings
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    <i class="bi-box-arrow-right"></i> Logout
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2>Hello Pradnya Ovhal, welcome back!</h2>
+            <p>Here is your financial overview.</p>
+        </div>
     </div>
 
-    <div class="cards">
+    <div class="row">
 
-        <div class="card">
-            <h3>Total Balance</h3>
-            <h2 class="blue">₹2,50,000</h2>
-            <p>Available balance</p>
+        <div class="col-lg-6 col-12 mb-4">
+            <div class="custom-block custom-block-balance">
+                <h5>Your Balance</h5>
+                <h1 class="mt-2">$109,900</h1>
+                <p>Account Number: ********1428</p>
+                <div class="mt-4">
+                    <p>Valid Date: 28/2028</p>
+                    <h6>Card Holder</h6>
+                    <h5>Pradnya Ovhal</h5>
+                </div>
+            </div>
         </div>
 
-        <div class="card">
-            <h3>Total Income</h3>
-            <h2 class="green">₹85,000</h2>
-            <p>Monthly income</p>
-        </div>
+        <div class="col-lg-6 col-12 mb-4">
+            <div class="custom-block bg-white">
+                <h5 class="mb-4">Exchange Rate</h5>
 
-        <div class="card">
-            <h3>Total Expenses</h3>
-            <h2 class="orange">₹32,500</h2>
-            <p>Monthly expenses</p>
-        </div>
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <span>🇺🇸 USD - US Dollar</span>
+                    <span>1.0931</span>
+                </div>
 
-    </div>
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <span>🇸🇬 SGD - Singapore Dollar</span>
+                    <span>0.6901</span>
+                </div>
 
-    <div class="content">
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <span>🇬🇧 GBP - British Pound</span>
+                    <span>1.1520</span>
+                </div>
 
-        <div class="section" id="transactions">
-            <h2>Recent Transactions</h2>
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <span>🇦🇺 AUD - Australian Dollar</span>
+                    <span>0.6110</span>
+                </div>
 
-            <table>
-                <tr>
-                    <th>DESCRIPTION</th>
-                    <th>DATE</th>
-                    <th>AMOUNT</th>
-                    <th>STATUS</th>
-                </tr>
-
-                <tr>
-                    <td>Salary Credit</td>
-                    <td>09 Dec 2026</td>
-                    <td class="green">+₹45,000</td>
-                    <td><span class="status">Success</span></td>
-                </tr>
-
-                <tr>
-                    <td>Shopping</td>
-                    <td>08 Dec 2026</td>
-                    <td class="orange">-₹2,500</td>
-                    <td><span class="status">Success</span></td>
-                </tr>
-
-                <tr>
-                    <td>Electricity Bill</td>
-                    <td>07 Dec 2026</td>
-                    <td class="orange">-₹1,200</td>
-                    <td><span class="status">Success</span></td>
-                </tr>
-
-                <tr>
-                    <td>Online Payment</td>
-                    <td>05 Dec 2026</td>
-                    <td class="orange">-₹800</td>
-                    <td><span class="status">Success</span></td>
-                </tr>
-            </table>
-        </div>
-
-        <div class="section" id="payments">
-            <h2>Quick Actions</h2>
-
-            <div class="quick-action">💳 View Bank Accounts</div>
-            <div class="quick-action">💸 Transfer Money</div>
-            <div class="quick-action">📄 Download Statement</div>
-            <div class="quick-action">📊 View Reports</div>
-
-            <br>
-            <h3>Account Information</h3>
-            <p id="accounts">Account: XXXX XXXX 1234</p>
-            <p>Account Type: Savings</p>
-            <p>Branch: Pune</p>
+                <div class="d-flex justify-content-between py-3">
+                    <span>🇪🇺 EUR - Euro</span>
+                    <span>1.1020</span>
+                </div>
+            </div>
         </div>
 
     </div>
 
-    <br>
+    <div class="row">
 
-    <div class="section" id="settings">
-        <h2>Account Settings</h2>
-        <p>Manage your profile and account preferences.</p>
-        <br>
-        <button onclick="alert('Demo banking dashboard')">
-            View Profile
-        </button>
+        <div class="col-lg-4 col-12 mb-4">
+            <div class="custom-block bg-white text-center">
+                <img src="images/medium-shot-happy-man-smiling.jpg"
+                     class="profile-image img-fluid rounded-circle mb-3"
+                     alt="Thomas">
+
+                <h5>Pradnya Ovhal</h5>
+                <p>Email: pradnya@site.com</p>
+                <p>Phone: 8965432678</p>
+
+                <button class="btn btn-primary">View Profile</button>
+            </div>
+        </div>
+
+        <div class="col-lg-8 col-12 mb-4">
+            <div class="custom-block bg-white">
+                <h5 class="mb-4">Quick Actions</h5>
+
+                <div class="row text-center">
+                    <div class="col-3">
+                        <i class="bi-plus-circle fs-2"></i>
+                        <p>Top Up</p>
+                    </div>
+
+                    <div class="col-3">
+                        <i class="bi-qr-code fs-2"></i>
+                        <p>Scan & Pay</p>
+                    </div>
+
+                    <div class="col-3">
+                        <i class="bi-send fs-2"></i>
+                        <p>Send</p>
+                    </div>
+
+                    <div class="col-3">
+                        <i class="bi-arrow-down-circle fs-2"></i>
+                        <p>Request</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
     </div>
 
-    <br>
-    <footer id="help">
-        <p>© 2026 Mini Finance Dashboard | All Rights Reserved</p>
+    <div class="row">
+
+        <div class="col-12 mb-4">
+            <div class="custom-block bg-white">
+                <h5 class="mb-4">Recent Transactions</h5>
+
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <div>
+                        <h6>Daniel Jones</h6>
+                        <small>C2C Transfer</small>
+                    </div>
+                    <div class="text-end">
+                        <small>05/12/2026</small>
+                        <h6 class="text-danger">- $250</h6>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between border-bottom py-3">
+                    <div>
+                        <h6>Public Bank</h6>
+                        <small>Mobile Reload</small>
+                    </div>
+                    <div class="text-end">
+                        <small>22/08/2026</small>
+                        <h6 class="text-success">+ $280</h6>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between py-3">
+                    <div>
+                        <h6>Store</h6>
+                        <small>Payment Received</small>
+                    </div>
+                    <div class="text-end">
+                        <small>22/08/2026</small>
+                        <h6 class="text-success">+ $280</h6>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="text-center py-4">
+        <p>Copyright © 2026 Mini Finance | Design: Tooplate</p>
     </footer>
 
 </div>
+</div>
+</main>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/custom.js"></script>
 
 </body>
 </html>
+
